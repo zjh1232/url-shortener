@@ -1,5 +1,7 @@
 ﻿# URL 短链接服务
 
+[GitHub 仓库](https://github.com/zjh1232/url-shortener)
+
 一个功能完整的 URL 短链接生成服务，支持自定义短码、访问统计、QR 码生成和链接有效期设置。
 
 ## 技术栈
@@ -96,3 +98,4 @@ curl -X POST http://localhost:8000/shorten \
 2. 在 Render 创建新 Web Service，连接仓库
 3. 设置环境变量：`BASE_URL`、`DATABASE_URL`
 4. 部署后自动获得 HTTPS 域名
+
